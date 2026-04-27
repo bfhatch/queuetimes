@@ -2,7 +2,8 @@
 # Theme Park ride queue times
 # This is a circuit python program that connects a Raspberry Pi Pico W to the interenet to queue-times and pulls the .json file down and displays the ride ques for Disneyland, California Adventure, Universal Hollywood, Universal Orlando, Islands of Adventure, Epic Universe. 
 
-# Hardware: Raspberry Pi Pico
+# Hardware: 
+            Raspberry Pi Pico
             .96" SSD1306 OLED display
             Miniature Micro momentary Tactile Push Button Switch
 # How it works-
